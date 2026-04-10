@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevsPlaza | Estúdio de Soluções Digitais</title>
+    <meta name="description" content="Agência de desenvolvimento web especializada em experiências digitais premium e alta performance.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://devsplaza.com/">
+    <meta property="og:title" content="DevsPlaza | Estúdio de Soluções Digitais">
+    <meta property="og:description" content="Agência de desenvolvimento web especializada em experiências digitais premium e alta performance.">
+    <meta property="og:image" content="https://devsplaza.com/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://devsplaza.com/">
+    <meta property="twitter:title" content="DevsPlaza | Estúdio de Soluções Digitais">
+    <meta property="twitter:description" content="Agência de desenvolvimento web especializada em experiências digitais premium e alta performance.">
+    <meta property="twitter:image" content="https://devsplaza.com/og-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="loader-logo">DEVS<span>PLAZA</span></div>
+        <div class="loader-bar">
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+
+    <!-- Background Effects -->
+    <div class="ambient-bg">
+        <div class="grid-overlay"></div>
+        <div class="glow-blob glow-1"></div>
+        <div class="glow-blob glow-2"></div>
+        <div class="glow-blob glow-3"></div>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <img src="logo.png" alt="Logo">
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Início</a>
+                <a href="#projects" class="nav-link">Projetos</a>
+                <a href="#services" class="nav-link">Serviços</a>
+                <a href="#about" class="nav-link">Sobre</a>
+                <a href="#contact" class="nav-link">Contato</a>
+            </nav>
+            <button class="hamburger-menu" id="hamburger-menu" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero section-padding">
+        <div class="container hero-content fade-in-up">
+            <h1>Transformamos ideias em <br><span class="accent-text">experiências digitais</span></h1>
+            <p>Design moderno, performance extrema e engenharia de software de ponta para elevar o nível do seu negócio na web.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">Ver projetos</a>
+                <button class="btn btn-secondary open-contact">Falar com a gente</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Marquee -->
+    <div class="tech-marquee-section">
+        <div class="marquee-wrapper">
+            <div class="marquee-track">
+                <div class="marquee-content">
+                    <span class="tech-item">REACT</span><span class="tech-delimiter">•</span>
+                    <span class="tech-item">NODE.JS</span><span class="tech-delimiter">•</span>
+                    <span class="tech-item">TYPESCRIPT</span><span class="tech-delimiter">•</span>
+                    <span class="tech-item">AWS</span><span class="tech-delimiter">•</span>
+                    <span class="tech-item">NEXT.JS</span><span class="tech-delimiter">•</span>
+                    <span class="tech-item">GRAPHQL</span><span class="tech-delimiter">•</span>
+                    <span class="tech-item">POSTGRES</span><span class="tech-delimiter">•</span>
+                </div>
+                <!-- Duplicate for seamless scroll -->
+                <div class="marquee-content" aria-hidden="true">
+                    <span class="tech-item">REACT</span><span class="tech-delimiter">•</span>
+                    <span class="tech-item">NODE.JS</span><span class="tech-delimiter">•</span>
+                    <span class="tech-item">TYPESCRIPT</span><span class="tech-delimiter">•</span>
+                    <span class="tech-item">AWS</span><span class="tech-delimiter">•</span>
+                    <span class="tech-item">NEXT.JS</span><span class="tech-delimiter">•</span>
+                    <span class="tech-item">GRAPHQL</span><span class="tech-delimiter">•</span>
+                    <span class="tech-item">POSTGRES</span><span class="tech-delimiter">•</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section-padding">
+        <div class="container section-header fade-in">
+            <h2>Projetos<br>Selecionados</h2>
+            <div class="spacer-line"></div>
+        </div>
+        <div class="container project-grid">
+            <!-- Project 1 -->
+            <div class="project-card fade-in" data-id="1">
+                <div class="project-img-wrapper">
+                    <img src="project1.png" alt="Lumina Finance" class="project-img">
+                    <div class="project-overlay">
+                        <button class="btn btn-primary view-project-btn">Ver projeto</button>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Lumina Finance</h3>
+                    <p class="category">Web Application</p>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="project-card fade-in" data-id="2">
+                <div class="project-img-wrapper">
+                    <img src="project2.png" alt="Chrono Commerce" class="project-img">
+                    <div class="project-overlay">
+                        <button class="btn btn-primary view-project-btn">Ver projeto</button>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Chrono Commerce</h3>
+                    <p class="category">E-commerce / Mobile</p>
+                </div>
+            </div>
+            <!-- Project 3 -->
+            <div class="project-card fade-in" data-id="3">
+                <div class="project-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=600&fit=crop" alt="Synergy IDE" class="project-img">
+                    <div class="project-overlay">
+                        <button class="btn btn-primary view-project-btn">Ver projeto</button>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Synergy IDE</h3>
+                    <p class="category">Desktop Software</p>
+                </div>
+            </div>
+            <!-- Project 4 -->
+            <div class="project-card fade-in" data-id="4">
+                <div class="project-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&h=600&fit=crop" alt="Vertex Security" class="project-img">
+                    <div class="project-overlay">
+                        <button class="btn btn-primary view-project-btn">Ver projeto</button>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Vertex Security</h3>
+                    <p class="category">Landing Page</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="testimonial-section section-padding">
+        <div class="container testimonial-container fade-in">
+            <div class="testimonial-header">
+                <div class="quote-mark">“</div>
+                <div class="testimonial-controls">
+                    <button class="slider-arrow prev-testimonial" aria-label="Depoimento anterior">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                    </button>
+                    <button class="slider-arrow next-testimonial" aria-label="Próximo depoimento">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="testimonial-slider" id="testimonial-slider">
+                <!-- Slide 1 -->
+                <div class="testimonial-slide">
+                    <h3 class="testimonial-text">O nível de rigor técnico da DevsPlaza é impressionante. O produto não apenas ficou esteticamente brilhante, mas a arquitetura nos poupou meses de refatoração garantindo uma conversão gigantesca logo no primeiro mês.</h3>
+                    <div class="testimonial-author">
+                         <div class="author-photo">
+                             <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="Victor Santos">
+                         </div>
+                         <div class="author-info">
+                             <h4>Victor Santos</h4>
+                             <p>CTO @ InovaTech</p>
+                         </div>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="testimonial-slide">
+                    <h3 class="testimonial-text">A DevsPlaza entregou um MVP em 4 semanas que parecia um produto de 6 meses. O design editorial deles é o que nos diferencia no mercado hoje e nos ajudou a captar nossa rodada Seed com facilidade.</h3>
+                    <div class="testimonial-author">
+                         <div class="author-photo">
+                             <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop" alt="Ana Rocha">
+                         </div>
+                         <div class="author-info">
+                             <h4>Ana Rocha</h4>
+                             <p>Founder @ Echo App</p>
+                         </div>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="testimonial-slide">
+                    <h3 class="testimonial-text">Trabalhar com a equipe foi transformador. Eles não apenas codificam, eles questionam o produto para garantir que a engenharia esteja alinhada ao negócio e à experiência final do usuário.</h3>
+                    <div class="testimonial-author">
+                         <div class="author-photo">
+                             <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop" alt="Ricardo Lima">
+                         </div>
+                         <div class="author-info">
+                             <h4>Ricardo Lima</h4>
+                             <p>Head of Product @ Nexus</p>
+                         </div>
+                    </div>
+                </div>
+                <!-- Slide 4 -->
+                <div class="testimonial-slide">
+                    <h3 class="testimonial-text">Nossa escala de Black Friday foi um sucesso absoluto graças à infraestrutura e performance que a DevsPlaza implementou no nosso e-commerce. Zero downtime sob carga massiva de usuários.</h3>
+                    <div class="testimonial-author">
+                         <div class="author-photo">
+                             <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&h=100&fit=crop" alt="Bia Alencar">
+                         </div>
+                         <div class="author-info">
+                             <h4>Bia Alencar</h4>
+                             <p>Operations @ Glow Retail</p>
+                         </div>
+                    </div>
+                </div>
+                <!-- Slide 5 -->
+                <div class="testimonial-slide">
+                    <h3 class="testimonial-text">Segurança e sigilo eram nossas prioridades. A DevsPlaza entregou uma plataforma financeira blindada, superando todas as nossas expectativas técnicas e de prazo.</h3>
+                    <div class="testimonial-author">
+                         <div class="author-photo">
+                             <img src="https://images.unsplash.com/photo-1519085184528-7cba7f4d75a1?w=100&h=100&fit=crop" alt="Gabriel Mota">
+                         </div>
+                         <div class="author-info">
+                             <h4>Gabriel Mota</h4>
+                             <p>CEO @ FinFlow</p>
+                         </div>
+                    </div>
+                </div>
+                <!-- Slide 6 -->
+                <div class="testimonial-slide">
+                    <h3 class="testimonial-text">Como designer, sou extremamente criteriosa. A fidelidade com que a equipe transformou meus layouts em código funcional e performático é simplesmente impecável.</h3>
+                    <div class="testimonial-author">
+                         <div class="author-photo">
+                             <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&h=100&fit=crop" alt="Mariana Luz">
+                         </div>
+                         <div class="author-info">
+                             <h4>Mariana Luz</h4>
+                             <p>UX Lead @ Designify</p>
+                         </div>
+                    </div>
+                </div>
+                <!-- Slide 7 -->
+                <div class="testimonial-slide">
+                    <h3 class="testimonial-text">Construímos uma solução complexa de ESG do zero. A fluidez da comunicação e o domínio técnico da DevsPlaza foram os pilares para o sucesso do nosso lançamento internacional.</h3>
+                    <div class="testimonial-author">
+                         <div class="author-photo">
+                             <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop" alt="Felipe Terra">
+                         </div>
+                         <div class="author-info">
+                             <h4>Felipe Terra</h4>
+                             <p>Co-founder @ GreenBlocks</p>
+                         </div>
+                    </div>
+                </div>
+                <!-- Slide 8 -->
+                <div class="testimonial-slide">
+                    <h3 class="testimonial-text">O profissionalismo e a transparência durante todo o processo de desenvolvimento são raros de encontrar. Indico a DevsPlaza para qualquer startup que precise de escala real.</h3>
+                    <div class="testimonial-author">
+                         <div class="author-photo">
+                             <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop" alt="Luiza Costa">
+                         </div>
+                         <div class="author-info">
+                             <h4>Luiza Costa</h4>
+                             <p>Director @ Venture Lab</p>
+                         </div>
+                    </div>
+                </div>
+                <!-- Slide 9 -->
+                <div class="testimonial-slide">
+                    <h3 class="testimonial-text">Precisávamos de velocidade sem abrir mão da qualidade. A DevsPlaza implementou uma pipeline de deploy que transformou nossa rotina produtiva de forma definitiva.</h3>
+                    <div class="testimonial-author">
+                         <div class="author-photo">
+                             <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&h=100&fit=crop" alt="Thiago Nunes">
+                         </div>
+                         <div class="author-info">
+                             <h4>Thiago Nunes</h4>
+                             <p>Tech Lead @ Logis</p>
+                         </div>
+                    </div>
+                </div>
+                <!-- Slide 10 -->
+                <div class="testimonial-slide">
+                    <h3 class="testimonial-text">O time da DevsPlaza não entrega apenas código; eles entregam paz de espírito para os founders. O produto final superou o padrão internacional de usabilidade.</h3>
+                    <div class="testimonial-author">
+                         <div class="author-photo">
+                             <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop" alt="Sofia Reyes">
+                         </div>
+                         <div class="author-info">
+                             <h4>Sofia Reyes</h4>
+                             <p>Founder @ Solara</p>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding">
+        <div class="container section-header fade-in">
+            <h2>Especialidades</h2>
+            <p>Engenharia de precisão para desafios que operam em alta escala.</p>
+        </div>
+        <div class="container services-grid">
+            <div class="service-card fade-in">
+                <div class="service-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                </div>
+                <h3>Desenvolvimento Web</h3>
+                <p>Aplicações robustas e modernas construídas nas mais avançadas tecnologias do ecossistema JavaScript.</p>
+            </div>
+            <div class="service-card fade-in">
+                <div class="service-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg>
+                </div>
+                <h3>Sistemas Web</h3>
+                <p>Software sob medida. Desenvolvemos com integridade arquitetônica, priorizando a performance e sustentabilidade do código.</p>
+            </div>
+            <div class="service-card fade-in">
+                <div class="service-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3"></path><path d="M21 12l-6-6"></path><path d="M21 12l-6 6"></path></svg>
+                </div>
+                <h3>Landing Pages</h3>
+                <p>Design de alta conversão para tráfego e leads. Foco em estética de altíssimo nível aliada a excelente performance técnica.</p>
+            </div>
+            <div class="service-card fade-in">
+                <div class="service-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><line x1="9" y1="9" x2="9.01" y2="9"></line><line x1="15" y1="9" x2="15.01" y2="9"></line></svg>
+                </div>
+                <h3>UI/UX Design</h3>
+                <p>Estética refinada e foco na experiência. Cada interface é forjada visando usabilidade, consistência e micro-interação agradável.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workflow Section -->
+    <section class="workflow-section section-padding">
+        <div class="container section-header fade-in">
+            <h2>Processo de<br>Entrega</h2>
+            <p>Trabalhamos em sprints rigorosas e orientadas a valor.</p>
+        </div>
+        <div class="container workflow-grid">
+            <div class="workflow-step fade-in">
+                <span class="step-num">01</span>
+                <h4>Discovery</h4>
+                <p>Análise arquitetural profunda, UI/UX premium e documentação restrita de escopo técnico.</p>
+            </div>
+            <div class="workflow-step fade-in">
+                <span class="step-num">02</span>
+                <h4>Engenharia</h4>
+                <p>Construção pesada utilizando metodologias limpas. Testes automatizados e CI/CD escaláveis.</p>
+            </div>
+            <div class="workflow-step fade-in">
+                <span class="step-num">03</span>
+                <h4>QA & Auditoria</h4>
+                <p>Nenhum bit sai sem testes. Performance garantida de 100/100 Lighthouse com responsividade real.</p>
+            </div>
+            <div class="workflow-step fade-in">
+                <span class="step-num">04</span>
+                <h4>Lançamento</h4>
+                <p>Deploy orquestrado e seguro da sua aplicação de forma blindada, focada unicamente na sua escalabilidade.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Differentials Section -->
+    <section class="differentials section-padding">
+        <div class="container differentials-container fade-in">
+            <div class="differentials-content">
+                <h2>Por que a<br>DevsPlaza?</h2>
+                <ul class="diferential-list">
+                    <li>
+                        <span class="number">01</span>
+                        <div class="diff-text">
+                            <h4>Foco em Resultado</h4>
+                            <p>Não entregamos apenas código, entregamos ferramentas que geram valor real e escalável para o seu negócio.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="number">02</span>
+                        <div class="diff-text">
+                            <h4>Design Moderno</h4>
+                            <p>Descartes visuais de altíssima qualidade visual, minimalismo luxuoso e respeito pela estética.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="number">03</span>
+                        <div class="diff-text">
+                            <h4>Alta Performance</h4>
+                            <p>Construção focada em tempo de renderização imediato, SEO técnico embutido e fluidez interativa.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="differentials-image">
+                 <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&h=800&fit=crop" alt="Nossa cultura" class="img-fluid">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container about-container fade-in">
+             <div class="about-tag">Sobre Nós</div>
+             <h2 class="about-headline">A DevsPlaza é um estúdio de curadoria digital. Acreditamos que a tecnologia deve ser invisível e a experiência inesquecível. Unimos engenharia de software rigorosa com design editorial para criar o futuro da web.</h2>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section section-padding">
+        <div class="container fade-in">
+            <div class="section-header">
+                <h2>Perguntas<br>Frequentes</h2>
+            </div>
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-question">A DevsPlaza utiliza templates ou cria layouts do absoluto zero? <span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><div class="faq-content">Toda a nossa interface é um rascunho em branco. Desenhamos arquiteturalmente pelo Figma cada grão visual focado na sua autoridade, dispensando templates pesados que atrasariam o SEO da sua marca.</div></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Qual a taxa de tempo médio na execução de um software? <span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><div class="faq-content">Buscamos agilidade cirúrgica. Páginas de Conversões e Landing Pages variam entre 2 à 4 semanas em alta precisão. Softwares de grande nível costumam navegar por entre 6 a 12 semanas.</div></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Receberei acompanhamento após a primeira release? <span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><div class="faq-content">Garantimos a qualidade técnica. Temos suportes paralelos estritos a contratos mais longos onde cuidamos de todo seu ambiente Cloud. Nosso sistema continua na sua segurança.</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="cta section-padding">
+        <div class="container cta-container fade-in">
+            <h2>Vamos tirar sua<br> ideia do papel?</h2>
+            <button class="btn btn-primary btn-large cta-btn open-contact">
+                Mandar Mensagem
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <img src="logo.png" alt="Logo">
+                </a>
+                <p>Estúdio brasileiro de desenvolvimento web focado em engenharia e design de alta performance.</p>
+            </div>
+            <div class="footer-links">
+                <div>
+                    <h4>Social</h4>
+                    <a href="#">Instagram</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">GitHub</a>
+                    <a href="#">Behance</a>
+                </div>
+                <div>
+                    <h4>Contato</h4>
+                    <p>hello@devsplaza.com</p>
+                    <p>+55 11 99999-9999</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DevsPlaza. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div id="project-modal" class="modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="close-modal" aria-label="Fechar Modal">&times;</button>
+            <div class="modal-body">
+                <h2 id="modal-title">Título do Projeto</h2>
+                <div class="modal-tags" id="modal-tags">
+                     <!-- Inject -->
+                </div>
+                <div class="modal-text-cols">
+                    <div class="col">
+                        <h4>O Desafio</h4>
+                        <p id="modal-problem">Descrição</p>
+                    </div>
+                    <div class="col">
+                         <h4>A Solução</h4>
+                         <p id="modal-solution">Descrição</p>
+                    </div>
+                </div>
+                <div class="modal-tech-wrapper">
+                    <h4>Stack Tecnológico</h4>
+                    <div class="modal-techs" id="modal-techs">
+                        <!-- Tech tags injected via JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div id="contact-modal" class="modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content modal-contact-content">
+            <button class="close-modal close-contact" aria-label="Fechar Modal">&times;</button>
+            <div class="modal-body" id="contact-modal-body">
+                <h2>Iniciar Projeto</h2>
+                <p class="modal-subtitle">Preencha os campos abaixo e entraremos em contato em menos de 24h.</p>
+                
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nome Completo</label>
+                        <input type="text" id="name" name="name" placeholder="Como podemos te chamar?" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail Corporativo</label>
+                        <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Sobre o seu projeto</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Conte-nos brevemente sobre sua ideia..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        Enviar Proposta
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                    </button>
+                </form>
+            </div>
+            
+            <!-- Success Message (Hidden by Default) -->
+            <div class="modal-body success-message" id="contact-success" style="display: none; text-align: center; padding: 60px 0;">
+                <div class="success-icon">
+                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #4BB543;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                </div>
+                <h2>Mensagem Enviada!</h2>
+                <p>Obrigado pelo interesse. Nossa equipe de engenharia analisará sua proposta e retornará muito em breve.</p>
+                <button class="btn btn-secondary close-contact" style="margin-top: 30px;">Fechar</button>
+            </div>
+        </div>
+    </div>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" class="back-to-top" aria-label="Voltar ao topo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
